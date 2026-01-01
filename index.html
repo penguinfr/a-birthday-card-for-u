@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>for you ♡</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #f9f5f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 32px 28px;
+      width: 320px;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+      animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+      font-size: 18px;
+      font-weight: 500;
+      color: #5a4a42;
+      margin-bottom: 18px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid #e6ddd5;
+      font-size: 14px;
+      outline: none;
+      font-family: inherit;
+    }
+
+    input::placeholder {
+      color: #c2b8b0;
+    }
+
+    button {
+      margin-top: 18px;
+      width: 100%;
+      padding: 12px;
+      border-radius: 14px;
+      border: none;
+      background: #f0b7b7;
+      color: white;
+      font-size: 14px;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #e8a7a7;
+    }
+
+    .msg {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #b8aaa0;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>enter the secret code ♡</h1>
+
+    <input 
+      type="password" 
+      id="password" 
+      placeholder="hint: something special">
+
+    <button onclick="check()">unlock</button>
+
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <script>
+    function check() {
+      const correct = "penguin"; // GANTI PASSCODE
+      const input = document.getElementById("password").value;
+      const msg = document.getElementById("msg");
+
+      if (input === correct) {
+        msg.innerText = "opening your card… 🌷";
+        setTimeout(() => {
+          window.location.href = "https://kinopio.club/a-birthday-card-for-u--bmYMpp0PjhonqH6q64Kw3"; // GANTI LINK KINOPIO
+        }, 900);
+      } else {
+        msg.innerText = "wrong code, try again ♡";
+      }
+    }
+  </script>
+
+</body>
+</html>
